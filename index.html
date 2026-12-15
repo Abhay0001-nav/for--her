@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>For u cutie 🥰</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,600&family=Great+Vibes&family=Space+Mono&display=swap" rel="stylesheet" />
+<style>
+  html,body{margin:0;height:100%;background:radial-gradient(ellipse at 50% 30%,#241238 0%,#07060d 70%);overflow:hidden;color:#fff;font-family:'Space Mono',monospace}
+  canvas{position:fixed;inset:0;z-index:1;display:block}
+  #bg{position:fixed;inset:0;z-index:0;text-align:center;pointer-events:none}
+  #title{margin:6vh 12px 0;font:400 clamp(44px,10vw,96px)/1.05 'Great Vibes',cursive;
+    background:linear-gradient(90deg,#ffc2dc,#fff2b0,#ffc2dc);-webkit-background-clip:text;background-clip:text;
+    -webkit-text-fill-color:transparent;filter:drop-shadow(0 0 18px #ff6fae88);animation:glow 3s ease-in-out infinite alternate}
+  #title span{-webkit-text-fill-color:initial}
+  #sub{font:italic 600 clamp(18px,3.4vw,30px) 'Cormorant Garamond',serif;letter-spacing:3px;color:#ffe9a8;
+    text-shadow:0 0 14px #ffb84d99;margin-top:4px}
+  @keyframes glow{from{filter:drop-shadow(0 0 10px #ff6fae66)}to{filter:drop-shadow(0 0 26px #ff6faeee)}}
+  #hud{position:fixed;inset:0;z-index:2;pointer-events:none}
+  #stats{position:absolute;top:14px;left:16px;font-size:10px;opacity:.65}
+  #stats b{display:block;font-size:22px;margin:2px 0 8px}
+  #stats span{color:#9ef0b8}
+  #stages{position:absolute;bottom:14px;left:16px;display:flex;gap:12px;font-size:10px}
+  #stages i{font-style:normal;opacity:.3;transition:opacity .6s}
+  #stages i.on{opacity:1;color:#ffe27a}
+  #zoom{position:absolute;bottom:40px;width:100%;text-align:center;font-size:clamp(11px,2.4vw,15px);color:#ffd9ec;
+    text-shadow:0 0 10px #ff6fae;opacity:0;transition:opacity 2s;animation:pulse 2.2s ease-in-out infinite}
+  #zoom.on{opacity:1}
+  @keyframes pulse{50%{transform:scale(1.04)}}
+  #replay{position:absolute;top:12px;right:14px;pointer-events:auto;background:none;border:1px solid #fff5;color:#fff;
+    padding:6px 12px;border-radius:20px;font:11px 'Space Mono',monospace;opacity:0;transition:opacity 1s}
+  #replay.on{opacity:.8}
+</style>
+</head>
+<body>
+<div id="bg">
+  <div id="title">For u cutie <span>🥰</span></div>
+  <div id="sub">aapke favourite Daisy flowers</div>
+</div>
+<div id="hud">
+  <div id="stats">sentences<b id="s">0</b>languages<b><span id="l">0</span></b></div>
+  <button id="replay">replay</button>
+  <div id="zoom"> 😹😹😹😹😹😹😹😹😹😹😹😹😹😹😹😹😹😹😹</div>
+  <div id="stages"><i data-t="0.4">stems</i><i data-t="5.5">petals</i><i data-t="10">centers</i><i data-t="15.5">for u</i></div>
+</div>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
